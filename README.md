@@ -11,9 +11,9 @@ The image is a classic broadsheet front page, **THE WORLD TODAY**, that sums up 
 ## The day's stories
 
 1. **Pakistan (lead)** — The Reko Diq siege ends: commandos kill all seven Baloch gunmen; eight hostages (five Pakistanis, two South Africans, an Australian) and one soldier dead; 1,251 workers evacuated; Barrick suspends all operations at the mine (Reuters · Al Jazeera · AP).
-2. **Markets · Crypto** — Bitcoin hits $40,833, its lowest in a year, closing Saturday at $43,079, down 5.3% on the day after Friday's 14% plunge; US spot bitcoin ETFs lost $535.7m on Friday (Finnhub · Farside).
+2. **Markets · Crypto** — Bitcoin hits $40,833, its lowest since January 2024, closing Saturday at $43,079, down 5.3% on the day after Friday's 14% plunge; US spot bitcoin ETFs lost $535.7m on Friday (Finnhub · CoinGlass · Farside).
 3. **China** — A truck fire inside a Fujian expressway tunnel kills 26; five people, including the bus and truck drivers, are detained (CCTV · Al Jazeera).
-4. **Strait of Hormuz** — A US F-16 goes down near the strait; its pilot is rescued by a drone boat; the Pentagon calls it a likely shoot-down by an Iranian missile (ABC News).
+4. **Strait of Hormuz** — A US F-16 goes down near the strait; its pilot is rescued by a drone boat; the Pentagon calls it a likely shoot-down by an Iranian missile (ABC News · Washington Post).
 5. **Ukraine** — Russian strikes kill at least 12 across Ukraine, hitting Kyiv and the Kaniv dam; four die in Zaporizhzhia, two in Kyiv (Kyiv Post · Reuters).
 6. **Health** — Generic lenacapavir, a twice-yearly HIV prevention injection at ~$40 a year, reaches some 190,000 people in Zambia (Global Fund · Unitaid).
 7. **Space** — China's Tianwen-2 samples asteroid 2016 HO3, the smallest body ever sampled (Xinhua).
