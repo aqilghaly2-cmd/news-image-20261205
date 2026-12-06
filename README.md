@@ -10,22 +10,22 @@ The image is a classic broadsheet front page, **THE WORLD TODAY**, that sums up 
 
 ## The day's stories
 
-1. **Pakistan (lead)** — The Reko Diq siege ends: commandos kill all seven Baloch gunmen; eight hostages (five Pakistanis, two South Africans, an Australian) and one soldier dead; 1,251 workers evacuated (Reuters · Al Jazeera · AP).
-2. **Markets · Crypto** — Bitcoin slumps to $41,399, down 13.8% and its lowest since January 2024; $4.34B liquidated in 24 hours (Reuters · CoinGlass).
-3. **China** — A truck fire inside a Fujian expressway tunnel kills 26; the driver is arrested (CCTV · Al Jazeera).
-4. **Strait of Hormuz** — A US F-16 goes down near the strait; its pilot is rescued by a drone boat off Oman; US strikes on Iran's Qeshm Island reported (ABC News).
-5. **Ukraine** — A missile hits Kyiv's Oasis shopping centre, killing at least four; strikes on Zaporizhzhia kill three (Kyiv Post · Reuters).
+1. **Pakistan (lead)** — The Reko Diq siege ends: commandos kill all seven Baloch gunmen; eight hostages (five Pakistanis, two South Africans, an Australian) and one soldier dead; 1,251 workers evacuated; Barrick suspends all operations at the mine (Reuters · Al Jazeera · AP).
+2. **Markets · Crypto** — Bitcoin hits $40,833, its lowest in a year, closing Saturday at $43,079, down 5.3% on the day after Friday's 14% plunge; US spot bitcoin ETFs lost $535.7m on Friday (Finnhub · Farside).
+3. **China** — A truck fire inside a Fujian expressway tunnel kills 26; five people, including the bus and truck drivers, are detained (CCTV · Al Jazeera).
+4. **Strait of Hormuz** — A US F-16 goes down near the strait; its pilot is rescued by a drone boat; the Pentagon calls it a likely shoot-down by an Iranian missile (ABC News).
+5. **Ukraine** — Russian strikes kill at least 12 across Ukraine, hitting Kyiv and the Kaniv dam; four die in Zaporizhzhia, two in Kyiv (Kyiv Post · Reuters).
 6. **Health** — Generic lenacapavir, a twice-yearly HIV prevention injection at ~$40 a year, reaches some 190,000 people in Zambia (Global Fund · Unitaid).
 7. **Space** — China's Tianwen-2 samples asteroid 2016 HO3, the smallest body ever sampled (Xinhua).
 8. **Russia** — An explosion at the Sarov nuclear research centre kills five.
-9. **United States** — Fort Hood gunman Nidal Hasan faces a firing squad after the Supreme Court refuses a delay (BBC).
+9. **United States** — Fort Hood gunman Nidal Hasan is executed by firing squad, the military's first since 1961.
 10. **Wall Street** — Stocks slide on AI hardware fears; Nvidia delays its 10-Q filing.
-11. **Nigeria** — Gunmen kill at least 30 in attacks on Plateau State villages.
+11. **Gambia** — Gambians vote for president, with Barrow seeking a third term.
 12. **Tunisia** — At least 23 migrants, four of them children, drown off the coast.
-13. **Saudi Arabia** — Riyadh announces a stepped-up military response to Houthi attacks.
+13. **Strait of Hormuz** — Iran hit at least 15 US-escorted merchant ships in the strait in about two weeks (NYT).
 14. **Syria** — President al-Sharaa tells the Doha Forum Syria is working to bring millions of displaced people home (TRT World).
 15. **United States** — John Bolton is sentenced to six months in prison over classified documents.
-16. **Venezuela** — Stones and bottles are thrown at opposition leader Machado's convoy.
+16. **United States** — Trump names UN ambassador Mike Waltz as White House press secretary, starting 1 January.
 
 Markets band, closes of 5 December as reported: S&P 500 7,297 −1.47% · Nasdaq 24,187 −2.37% · Nikkei 59,945 −2.70% · Hang Seng 22,273 −1.17% · FTSE 10,976 +0.46% · Gold $3,783 +0.33%.
 
